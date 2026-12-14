@@ -1,0 +1,55 @@
+// Strings dos idiomas além do padrão. O inglês mora direto no
+// HTML (index.html) — é a página que o buscador indexa e que
+// funciona sem JavaScript. Para adicionar um idioma novo, basta
+// um dicionário novo aqui com as mesmas chaves; o botão de troca
+// no menu passa a oferecê-lo.
+window.STRINGS = {
+  pt: {
+    rotulo: "Português",
+    titulo: "SocksHttp — Cliente VPN com túnel SSH para Android",
+    meta_descricao: "SocksHttp: cliente VPN para Android com túnel SSH. Conecte-se via SSH direto, SSH com proxy ou SSH com SSL usando sua própria configuração.",
+    abrir_menu: "Abrir menu",
+    menu_metodos: "Métodos",
+    menu_capturas: "Capturas",
+    menu_como: "Como funciona",
+    menu_contato: "Contato",
+    icone_alt: "Ícone do SocksHttp",
+    chamada: "Cliente VPN para Android com túnel SSH.",
+    resumo: "Todo o tráfego do aparelho passa, criptografado, pelo servidor que você configurar — útil para navegar com mais privacidade e contornar restrições e censura da rede local.",
+    baixar: "Baixar na Google Play",
+    gratuito: "Gratuito · Android",
+    metodos_titulo: "Métodos de conexão",
+    metodo_direto: "SSH direto",
+    metodo_direto_texto: "Conexão direta ao servidor SSH, sem intermediários.",
+    metodo_proxy_texto: "O túnel SSH passa antes por um proxy HTTP, para redes que só deixam sair por ele.",
+    metodo_ssl_texto: "O túnel é encapsulado em SSL/TLS, para redes que inspecionam ou bloqueiam SSH puro.",
+    capturas_titulo: "Capturas de tela",
+    captura_anterior: "Captura anterior",
+    captura_proxima: "Próxima captura",
+    capturas_rotulo: "Capturas de tela do SocksHttp",
+    ampliar1: "Ampliar captura: Tela principal",
+    ampliar2: "Ampliar captura: Configurações SSH",
+    ampliar3: "Ampliar captura: Menu",
+    ampliar4: "Ampliar captura: Logs",
+    captura_alt1: "Tela principal do SocksHttp, com botão Start e seletor do método de conexão",
+    captura_alt2: "Tela de configurações SSH, com servidor, porta, usuário, senha e opções de DNS",
+    captura_alt3: "Menu lateral com ID do aparelho, rede móvel, configurações e configurações SSH",
+    captura_alt4: "Tela de logs da conexão",
+    legenda1: "Tela principal",
+    legenda2: "Configurações SSH",
+    legenda3: "Menu",
+    legenda4: "Logs",
+    como_titulo: "Como funciona",
+    passo1: "<strong class=\"text-body\">Instale o app</strong> pela Google Play.",
+    passo2: "<strong class=\"text-body\">Importe uma configuração.</strong> O SocksHttp não inclui servidor: é preciso um arquivo de configuração, obtido com seu provedor de VPN, com outros usuários ou criado por você, o que exige conhecimento avançado.",
+    passo3: "<strong class=\"text-body\">Conecte.</strong> Com a permissão de VPN do Android ativa, todo o tráfego de rede é encaminhado, criptografado, pelo servidor configurado.",
+    contato_titulo: "Contato e suporte",
+    contato_texto: "Dúvidas, problemas ou sugestões:",
+    privacidade: "Política de privacidade",
+    contato: "Contato",
+    legado: "Versão legada:",
+    fechar: "Fechar",
+    anterior: "&#8249; Anterior",
+    proxima: "Próxima &#8250;"
+  }
+};

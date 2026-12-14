@@ -1,30 +1,172 @@
 <!DOCTYPE html>
-<html>
-	<head>
-		<meta charset="UTF-8">
-		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<title>Página Inicial - SlipkProjects</title>
-		<link rel="stylesheet" href="styles.css">
-	</head>
-	<body>
-		<section>
-			<h2>Aviso</h2>
-			<p>Olá bem vindo. Estamos trabalhando em uma página web.</p>
-		</section>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" data-i18n-content="meta_descricao" content="SocksHttp: Android VPN client with an SSH tunnel. Connect via SSH direct, SSH with proxy, or SSH with SSL using your own configuration.">
+  <meta name="theme-color" content="#0b1220">
+  <title data-i18n="titulo">SocksHttp — SSH tunnel VPN client for Android</title>
+  <link rel="icon" href="assets/imagens/ic_sks.png">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-5.3.9/bootstrap.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="alternate" hreflang="pt-BR" href="./?lang=pt">
+  <link rel="alternate" hreflang="en" href="./">
+  <link rel="alternate" hreflang="x-default" href="./">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="./index.html">
+          <img src="assets/imagens/ic_sks.png" alt="" width="32" height="32" class="rounded">
+          SlipkProjects
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Open menu" data-i18n-aria="abrir_menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#methods" data-i18n="menu_metodos">Methods</a></li>
+            <li class="nav-item"><a class="nav-link" href="#screenshots" data-i18n="menu_capturas">Screenshots</a></li>
+            <li class="nav-item"><a class="nav-link" href="#how-it-works" data-i18n="menu_como">How it works</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="menu_contato">Contact</a></li>
+            <li class="nav-item">
+              <button class="nav-link d-flex align-items-center gap-1" type="button" id="trocaIdioma" lang="pt-BR">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m7.5-6.923c-.67.204-1.335.82-1.887 1.855-.143.268-.276.56-.395.872.705.157 1.472.251 2.282.265zM8 1.077a31.147 31.147 0 0 0-.493 3.165c.31-.015.624-.023.934-.023.31 0 .625.008.935.023A31.147 31.147 0 0 0 8 1.077M3.6 2.903c-.599.48-1.076 1.079-1.414 1.782.577.216 1.243.39 1.978.515.13-.365.284-.707.457-1.021C4.39 3.743 4.106 3.292 3.6 2.903m8.8 0c-.506.389-.79.84-1.021 1.276.173.314.327.656.457 1.021.735-.125 1.401-.3 1.978-.515a6.004 6.004 0 0 0-1.414-1.782M2.658 6.026A6.921 6.921 0 0 0 2 8c0 .65.123 1.273.347 1.845.53-.26 1.175-.482 1.912-.65-.074-.385-.122-.783-.143-1.195H2.658m2.506 0c.02.41.07.808.142 1.19.724-.116 1.5-.181 2.306-.188.806.007 1.582.072 2.306.188a9.949 9.949 0 0 0 .142-1.19c-.724-.116-1.5-.182-2.306-.189-.806.007-1.582.073-2.306.189m6.72 0h-1.458c-.021.412-.069.81-.143 1.195.737.168 1.382.39 1.912.65A6.921 6.921 0 0 0 14 8c0-.65-.123-1.273-.347-1.845-.53.26-1.175.482-1.912.65.074.385.122.783.143 1.195m-.506 3.17c-.13.365-.284.707-.457 1.021.231.436.515.887 1.021 1.276.599-.48 1.076-1.079 1.414-1.782-.577-.216-1.243-.39-1.978-.515m-8.744 0c-.735.125-1.401.3-1.978.515a6.004 6.004 0 0 0 1.414 1.782c.506-.389.79-.84 1.021-1.276-.173-.314-.327-.656-.457-1.021m2.212.518c.119.312.252.604.395.872.552 1.035 1.217 1.651 1.887 1.855a31.147 31.147 0 0 1-.493-3.165c-.81.014-1.577.108-2.282.265m3.167.49a31.147 31.147 0 0 1-.493 3.165c.67-.204 1.335-.82 1.887-1.855.143-.268.276-.56.395-.872-.705-.157-1.472-.251-2.282-.265z"/></svg>
+                <span id="trocaIdiomaRotulo">Português</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
 
-		<section>
-			<h2>Aplicativos</h2>
-			<ul class="flex_content">
-				<li><a href="https://play.google.com/store/apps/details?id=com.slipkprojects.sockshttp" target="_blank"><img src="assets/imagens/ic_sks.png" alt="Icone do app"><br />SocksHttp</a></li>
-				<li><a href="https://play.google.com/store/apps/details?id=com.slipkprojects.sksplus" target="_blank"><img src="assets/imagens/ic_sksplus.png" alt="Icone do app"><br />SocksHttp Plus</a></li>
-			</ul>
-		</section>
+  <main class="container">
+    <section class="text-center py-5">
+      <img src="assets/imagens/ic_sks.png" alt="SocksHttp icon" data-i18n-alt="icone_alt" width="96" height="96" class="rounded-4">
+      <h1 class="display-4 fw-bold mt-3 mb-1">SocksHttp</h1>
+      <p class="fs-4 text-info" data-i18n="chamada">Android VPN client with an SSH tunnel.</p>
+      <p class="text-body-secondary mx-auto resumo" data-i18n="resumo">All of your device's traffic goes, encrypted, through the server you configure — useful for browsing with more privacy and bypassing local network restrictions and censorship.</p>
+      <p class="mt-4 mb-2">
+        <a class="btn btn-info btn-lg rounded-pill px-4 fw-bold" href="https://play.google.com/store/apps/details?id=com.slipkprojects.sockshttp" rel="noopener" data-i18n="baixar">Get it on Google Play</a>
+      </p>
+      <p class="text-body-secondary small" data-i18n="gratuito">Free · Android</p>
+    </section>
 
-		<footer>
-			<h2>Links</h2>
-			<ul class="links_list">
-				<li><a href="PRIVACY.html">Termos de privacidade</a></li>
-			</ul>
-		</footer>
-	</body>
+    <section id="methods" class="py-4 border-top">
+      <h2 class="mb-4" data-i18n="metodos_titulo">Connection methods</h2>
+      <div class="row g-3">
+          <div class="col-md-4">
+            <div class="card h-100">
+              <div class="card-body">
+                <h3 class="card-title h5" data-i18n="metodo_direto">SSH direct</h3>
+                <p class="card-text text-body-secondary" data-i18n="metodo_direto_texto">A direct connection to the SSH server, with no intermediaries.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100">
+              <div class="card-body">
+                <h3 class="card-title h5">SSH + Proxy</h3>
+                <p class="card-text text-body-secondary" data-i18n="metodo_proxy_texto">The SSH tunnel goes through an HTTP proxy first, for networks that only let traffic out that way.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100">
+              <div class="card-body">
+                <h3 class="card-title h5">SSH + SSL</h3>
+                <p class="card-text text-body-secondary" data-i18n="metodo_ssl_texto">The tunnel is wrapped in SSL/TLS, for networks that inspect or block plain SSH.</p>
+              </div>
+            </div>
+          </div>
+      </div>
+    </section>
+
+    <section id="screenshots" class="py-4 border-top">
+      <h2 class="mb-4" data-i18n="capturas_titulo">Screenshots</h2>
+      <div class="carrossel" data-carrossel>
+        <button class="btn btn-outline-secondary carrossel-btn anterior" type="button" aria-label="Previous screenshot" data-i18n-aria="captura_anterior">&#8249;</button>
+        <div class="trilho" tabindex="0" aria-label="SocksHttp screenshots" data-i18n-aria="capturas_rotulo">
+          <figure class="captura-item">
+            <a href="assets/screenshots/screenshot-2.jpg" class="ampliar" data-indice="0" data-bs-toggle="modal" data-bs-target="#lightbox" aria-label="Enlarge screenshot: Main screen" data-i18n-aria="ampliar4" data-i18n-aria="ampliar3" data-i18n-aria="ampliar2" data-i18n-aria="ampliar1">
+              <img src="assets/screenshots/screenshot-2.jpg" class="rounded border captura" alt="SocksHttp main screen with the Start button and connection method selector" data-i18n-alt="captura_alt4" data-i18n-alt="captura_alt3" data-i18n-alt="captura_alt2" data-i18n-alt="captura_alt1" width="236" height="512">
+            </a>
+            <figcaption class="text-body-secondary mt-2" data-i18n="legenda1">Main screen</figcaption>
+          </figure>
+          <figure class="captura-item">
+            <a href="assets/screenshots/screenshot-5.jpg" class="ampliar" data-indice="1" data-bs-toggle="modal" data-bs-target="#lightbox" aria-label="Enlarge screenshot: SSH settings">
+              <img src="assets/screenshots/screenshot-5.jpg" class="rounded border captura" alt="SSH settings screen with server, port, user, password and DNS options" width="236" height="512">
+            </a>
+            <figcaption class="text-body-secondary mt-2" data-i18n="legenda2">SSH settings</figcaption>
+          </figure>
+          <figure class="captura-item">
+            <a href="assets/screenshots/screenshot-4.jpg" class="ampliar" data-indice="2" data-bs-toggle="modal" data-bs-target="#lightbox" aria-label="Enlarge screenshot: Menu">
+              <img src="assets/screenshots/screenshot-4.jpg" class="rounded border captura" alt="Side menu with device ID, mobile network, settings and SSH settings" width="236" height="512">
+            </a>
+            <figcaption class="text-body-secondary mt-2" data-i18n="legenda3">Menu</figcaption>
+          </figure>
+          <figure class="captura-item">
+            <a href="assets/screenshots/screenshot-3.jpg" class="ampliar" data-indice="3" data-bs-toggle="modal" data-bs-target="#lightbox" aria-label="Enlarge screenshot: Logs">
+              <img src="assets/screenshots/screenshot-3.jpg" class="rounded border captura" alt="Connection log screen" width="236" height="512">
+            </a>
+            <figcaption class="text-body-secondary mt-2" data-i18n="legenda4">Logs</figcaption>
+          </figure>
+        </div>
+        <button class="btn btn-outline-secondary carrossel-btn proximo" type="button" aria-label="Next screenshot" data-i18n-aria="captura_proxima">&#8250;</button>
+        <div class="carrossel-pontos"></div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="py-4 border-top">
+      <h2 class="mb-4" data-i18n="como_titulo">How it works</h2>
+      <ol class="text-body-secondary">
+          <li class="mb-2" data-i18n-html="passo1"><strong class="text-body">Install the app</strong> from Google Play.</li>
+          <li class="mb-2" data-i18n-html="passo2"><strong class="text-body">Import a configuration.</strong> SocksHttp does not include a server: you need a configuration file, obtained from your VPN provider, from other users of the app, or made by yourself, which requires advanced knowledge.</li>
+          <li class="mb-2" data-i18n-html="passo3"><strong class="text-body">Connect.</strong> With Android's VPN permission active, all network traffic is forwarded, encrypted, through the configured server.</li>
+      </ol>
+    </section>
+
+    <section id="contact" class="py-4 border-top">
+      <h2 class="mb-3" data-i18n="contato_titulo">Contact and support</h2>
+      <p><span data-i18n="contato_texto">Questions, problems, or suggestions:</span> <a href="mailto:slipkprojects@gmail.com">slipkprojects@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer class="container py-4 mt-3 border-top text-center text-body-secondary small">
+    <p class="mb-1">
+      <a href="PRIVACY.html" data-i18n="privacidade">Privacy policy</a>
+      ·
+      <a href="mailto:slipkprojects@gmail.com" data-i18n="contato">Contact</a>
+    </p>
+    <p class="mb-1"><span data-i18n="legado">Legacy version:</span>
+      <a href="https://play.google.com/store/apps/details?id=com.slipkprojects.sksplus" rel="noopener">SocksHttp Plus</a>
+    </p>
+    <p class="mb-0">© SlipkProjects</p>
+  </footer>
+
+  <div class="modal fade" id="lightbox" tabindex="-1" aria-labelledby="lightboxTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-6" id="lightboxTitulo"></h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" data-i18n-aria="fechar"></button>
+        </div>
+        <div class="modal-body text-center">
+          <img id="lightboxImagem" src="assets/screenshots/screenshot-2.jpg" alt="" class="img-fluid rounded captura-grande">
+        </div>
+        <div class="modal-footer justify-content-between">
+          <button type="button" class="btn btn-outline-secondary" id="lightboxAnterior" data-i18n-html="anterior">&#8249; Previous</button>
+          <span class="text-body-secondary small" id="lightboxContador"></span>
+          <button type="button" class="btn btn-outline-secondary" id="lightboxProximo" data-i18n-html="proxima">Next &#8250;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/vendor/bootstrap-5.3.9/bootstrap.bundle.min.js"></script>
+  <script src="strings.js"></script>
+  <script src="script.js"></script>
+</body>
 </html>

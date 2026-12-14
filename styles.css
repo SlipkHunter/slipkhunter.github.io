@@ -1,35 +1,116 @@
+/* SlipkProjects — ajustes próprios por cima do Bootstrap 5.3.9.
+   O framework fica em assets/vendor/bootstrap-5.3.9/, hospedado no
+   próprio repositório (sem CDN de terceiro). */
+
+:root {
+  --fundo: #0b1220;
+}
+
 body {
-    background-color: rgb(226, 215, 215);
-    padding: 40px 15px;
+  background-color: var(--fundo);
 }
 
-.links_list {
-    list-style: none;
-    padding: 0;
+.resumo {
+  max-width: 620px;
 }
 
-h4 {
-    font-size: 16px;
-    margin: 40px 0 10px 0;
-    font-weight: bold;
+/* Carrossel de capturas: o componente do Bootstrap mostra uma por
+   vez, então o trilho é próprio — 1 no celular, 2 em tela média e
+   as 4 lado a lado no PC, onde as setas somem por não haver rolagem. */
+.carrossel {
+  position: relative;
 }
 
-.flex_content {
-    display: flex;
-    padding: 0;
-    min-width: 100px;
-    flex-wrap: wrap;
+.trilho {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
 }
-.flex_content li {
-    background-color: blue;
-    margin-right: 10px;
-    list-style: none;
-    text-align: center;
+
+.trilho::-webkit-scrollbar {
+  display: none;
 }
-.flex_content a {
-    color: white;
+
+.captura-item {
+  flex: 0 0 100%;
+  margin: 0;
+  padding: 0 0.5rem;
+  scroll-snap-align: start;
+  text-align: center;
 }
-.flex_content img {
-    height: 48px;
-    width: 48px;
+
+@media (min-width: 576px) {
+  .captura-item {
+    flex-basis: 50%;
+  }
+}
+
+@media (min-width: 992px) {
+  .captura-item {
+    flex-basis: 25%;
+  }
+
+  .carrossel-btn,
+  .carrossel-pontos {
+    display: none;
+  }
+}
+
+.captura {
+  max-width: 100%;
+  height: auto;
+  cursor: zoom-in;
+}
+
+.carrossel-btn {
+  position: absolute;
+  top: 40%;
+  z-index: 2;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  line-height: 1;
+  transform: translateY(-50%);
+}
+
+.carrossel-btn.anterior {
+  left: 0;
+}
+
+.carrossel-btn.proximo {
+  right: 0;
+}
+
+.carrossel-pontos {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.carrossel-pontos button {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: 1px solid var(--bs-secondary-color);
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.carrossel-pontos button.ativo {
+  border-color: var(--bs-info);
+  background: var(--bs-info);
+}
+
+.captura-grande {
+  max-height: 78vh;
+  width: auto;
+}
+
+.privacidade {
+  max-width: 860px;
 }
